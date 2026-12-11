@@ -1,0 +1,437 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Professional video editor creating cinematic videos, YouTube content, Instagram Reels and promotional films.">
+
+  <title>FRAME. | Professional Video Editor</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="header">
+    <a href="#home" class="logo">FRAME<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Open navigation" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav class="nav-menu" id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#work">My Work</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact" class="nav-cta">Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+      <div class="hero-background"></div>
+      <div class="hero-shade"></div>
+
+      <div class="hero-container">
+
+        <div class="hero-label">
+          <span class="availability-dot"></span>
+          AVAILABLE FOR CREATIVE PROJECTS
+        </div>
+
+        <h1>
+          I MAKE<br>
+          STORIES<br>
+          <span>MOVE<span class="orange-dot">.</span></span>
+        </h1>
+
+        <div class="hero-details">
+
+          <p>
+            I'm a professional video editor transforming
+            raw footage into powerful visual stories.
+            Every frame has a purpose. Every story has an impact.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-orange">
+              EXPLORE MY WORK <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+            <a href="#contact" class="text-link">
+              LET'S CONNECT <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="hero-bottom">
+        <span>CREATIVE VIDEO EDITOR</span>
+        <span>01 — 08</span>
+        <a href="#work">SCROLL TO EXPLORE <i class="fa-solid fa-arrow-down"></i></a>
+      </div>
+
+      <div class="hero-vertical">VISUAL STORYTELLING · 2026</div>
+
+    </section>
+
+
+    <!-- MOVING TEXT -->
+    <section class="marquee" aria-label="Creative video editing">
+      <div class="marquee-track">
+        <span>EDIT WITH PURPOSE ✳ CREATE WITH PASSION ✳ VISUAL STORYTELLING ✳ </span>
+        <span>EDIT WITH PURPOSE ✳ CREATE WITH PASSION ✳ VISUAL STORYTELLING ✳ </span>
+      </div>
+    </section>
+
+
+    <!-- WORK SECTION -->
+    <section class="section work-section" id="work">
+
+      <div class="section-heading">
+        <div>
+          <span class="section-label">01 / SELECTED WORK</span>
+          <h2>MY CREATIVE<br>PLAYGROUND<span>.</span></h2>
+        </div>
+
+        <p>
+          A collection of visual stories, creative edits
+          and cinematic experiences.
+        </p>
+      </div>
+
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="youtube">YouTube</button>
+        <button class="filter-btn" data-filter="reels">Reels</button>
+        <button class="filter-btn" data-filter="commercial">Commercial</button>
+        <button class="filter-btn" data-filter="cinematic">Cinematic</button>
+      </div>
+
+      <div class="project-grid">
+
+        <article class="project-card" data-category="youtube">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=900&q=85" alt="Video production setup">
+            <span class="project-number">01</span>
+            <span class="project-type">YOUTUBE</span>
+            <div class="project-overlay">
+              <a href="#contact" aria-label="Discuss YouTube editing project">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Creative YouTube Edit</h3>
+            <span>Storytelling / Content Editing</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="reels">
+          <div class="project-image">
+            <video controls preload="metadata"
+                   poster="https://images.unsplash.com/photo-1536240478700-b869070f9279?w=900&q=85"
+                   aria-label="Social media reel editing sample">
+              <source src="assets/videos/reel-edit.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <span class="project-number">02</span>
+            <span class="project-type">REELS</span>
+          </div>
+          <div class="project-info">
+            <h3>Social Media Stories</h3>
+            <span>Instagram / Short Form Content</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="commercial">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900&q=85" alt="Modern commercial creative space">
+            <span class="project-number">03</span>
+            <span class="project-type">COMMERCIAL</span>
+            <div class="project-overlay">
+              <a href="#contact" aria-label="Discuss promotional video project">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Brand Promotional Film</h3>
+            <span>Branding / Promotional Video</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="cinematic">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=900&q=85" alt="Cinematic golden hour landscape">
+            <span class="project-number">04</span>
+            <span class="project-type">CINEMATIC</span>
+            <div class="project-overlay">
+              <a href="#contact" aria-label="Discuss cinematic video project">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Cinematic Visual Journey</h3>
+            <span>Color Grading / Film Editing</span>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="demo-note">
+        * These are sample portfolio concepts. Replace them with your actual editing projects.
+      </p>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=1000&q=85" alt="Professional filmmaker working on a video">
+        <div class="image-caption">CREATIVITY BEHIND EVERY FRAME.</div>
+      </div>
+
+      <div class="about-content">
+
+        <span class="section-label">02 / ABOUT ME</span>
+
+        <h2>MORE THAN<br>JUST AN <span>EDITOR.</span></h2>
+
+        <p class="about-intro">
+          Hey, I'm <strong>Your Name</strong> — a Professional
+          Video Editor passionate about turning ordinary
+          footage into extraordinary experiences.
+        </p>
+
+        <p class="about-description">
+          I believe great editing is more than cutting clips.
+          It's about understanding emotions, building rhythm,
+          choosing the right visuals and creating a story
+          that people remember.
+        </p>
+
+        <a href="#contact" class="btn btn-outline">
+          LET'S WORK TOGETHER <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- SOFTWARE SECTION -->
+    <section class="section software-section">
+
+      <div class="section-heading">
+        <div>
+          <span class="section-label">03 / MY TOOLKIT</span>
+          <h2>TOOLS OF<br>MY TRADE<span>.</span></h2>
+        </div>
+
+        <p>
+          The creative tools I use to bring
+          ideas to life.
+        </p>
+      </div>
+
+      <div class="software-grid">
+
+        <div class="software-card">
+          <span class="software-icon premiere">Pr</span>
+          <h3>Premiere Pro</h3>
+          <p>Professional video editing</p>
+        </div>
+
+        <div class="software-card">
+          <span class="software-icon after">Ae</span>
+          <h3>After Effects</h3>
+          <p>Motion graphics & effects</p>
+        </div>
+
+        <div class="software-card">
+          <span class="software-icon resolve">DaV</span>
+          <h3>DaVinci Resolve</h3>
+          <p>Color grading & finishing</p>
+        </div>
+
+        <div class="software-card">
+          <span class="software-icon capcut">Cc</span>
+          <h3>CapCut</h3>
+          <p>Short-form video editing</p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+    <section class="section services-section" id="services">
+
+      <div class="section-heading">
+        <div>
+          <span class="section-label">04 / WHAT I DO</span>
+          <h2>MY CREATIVE<br>SERVICES<span>.</span></h2>
+        </div>
+
+        <p>
+          From the first cut to the final frame,
+          creative solutions for every story.
+        </p>
+      </div>
+
+      <div class="service-list">
+
+        <div class="service-item">
+          <span class="service-number">01</span>
+          <h3>YouTube Video Editing</h3>
+          <span class="service-arrow">↗</span>
+        </div>
+
+        <div class="service-item">
+          <span class="service-number">02</span>
+          <h3>Instagram Reels & Shorts</h3>
+          <span class="service-arrow">↗</span>
+        </div>
+
+        <div class="service-item">
+          <span class="service-number">03</span>
+          <h3>Promotional Videos</h3>
+          <span class="service-arrow">↗</span>
+        </div>
+
+        <div class="service-item">
+          <span class="service-number">04</span>
+          <h3>Cinematic Video Editing</h3>
+          <span class="service-arrow">↗</span>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PROCESS SECTION -->
+    <section class="section process-section">
+
+      <div class="section-heading">
+        <div>
+          <span class="section-label">05 / HOW I WORK</span>
+          <h2>FROM IDEA<br>TO IMPACT<span>.</span></h2>
+        </div>
+      </div>
+
+      <div class="process-grid">
+
+        <div class="process-card">
+          <span>01</span>
+          <i class="fa-regular fa-lightbulb"></i>
+          <h3>Discover</h3>
+          <p>Understand your vision, audience and creative goals.</p>
+        </div>
+
+        <div class="process-card">
+          <span>02</span>
+          <i class="fa-solid fa-scissors"></i>
+          <h3>Edit</h3>
+          <p>Shape footage with storytelling, rhythm and creativity.</p>
+        </div>
+
+        <div class="process-card">
+          <span>03</span>
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <h3>Refine</h3>
+          <p>Add effects, sound, color and finishing touches.</p>
+        </div>
+
+        <div class="process-card">
+          <span>04</span>
+          <i class="fa-solid fa-circle-check"></i>
+          <h3>Deliver</h3>
+          <p>Deliver polished videos ready for your audience.</p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT CTA -->
+    <section class="contact-section" id="contact">
+
+      <span class="section-label">06 / HAVE A PROJECT?</span>
+
+      <h2>LET'S MAKE<br>SOMETHING <span>GREAT.</span></h2>
+
+      <p>
+        Have an idea, a story or a project in mind?
+        Let's bring it to life together.
+      </p>
+
+      <a href="mailto:hello@example.com" class="btn btn-orange">
+        START A PROJECT <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      </a>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <a href="#home" class="logo">FRAME<span>.</span></a>
+
+    <p>Creating stories, one frame at a time.</p>
+
+    <div class="social-links">
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+
+      <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+        <i class="fa-brands fa-youtube"></i>
+      </a>
+
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin-in"></i>
+      </a>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> FRAME. ALL RIGHTS RESERVED.</span>
+      <a href="#home">BACK TO TOP ↑</a>
+    </div>
+
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
